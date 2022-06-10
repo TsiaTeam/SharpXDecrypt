@@ -9,6 +9,9 @@
 ## 用法
 
 1、session路径：E:\NetSarang Computer\xshell6\Xshell\Sessions\
+
 2、拷贝session到攻击机 
+
 3、目标机执行命令获取username及sid：whoami /user
+
 4、./SharpXDecrypt_osx "./session"
